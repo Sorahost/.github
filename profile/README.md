@@ -13,6 +13,6 @@ SORAHOSTは、そうした「挑戦を止める理由」を一つずつ取り除
 
 学生だから、個人だから、小さなチームだからという理由で可能性が制限されることのない未来を目指し、私たちは技術と誠実な運営を通じて、挑戦するすべての人を支え続けます。
 
-https://sorahost.net
+https://sorahost.net/?from=github
 
 https://sorahost.net/discord
